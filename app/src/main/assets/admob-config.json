@@ -1,0 +1,11 @@
+{
+  "_comment": "AdMob readiness placeholders. Mohammad registers AdMob himself and supplies the real IDs; never share the account password. While these are empty the game shows NO ads, loads NO ad SDK and makes NO network calls. See README.md 'AdMob wiring' for the exact integration steps.",
+  "admobAppId": "",
+  "rewardedAdUnitId": "",
+  "interstitialAdUnitId": "",
+  "placements": {
+    "rewarded": ["revive", "double_coins"],
+    "interstitial": "after_game_over_only_max_1_per_3_runs_and_90_seconds_never_during_gameplay",
+    "banner": "not_used"
+  }
+}
